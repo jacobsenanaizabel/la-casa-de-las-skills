@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"/ABSOLUTE/PATH/TO/la-casa-de-las-skills/hooks/git-guardrails.mjs\""
+          }
+        ]
+      }
+    ]
+  }
+}
